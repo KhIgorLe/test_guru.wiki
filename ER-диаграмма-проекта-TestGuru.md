@@ -1,1 +1,2 @@
 Welcome to the test_guru wiki!
+![](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TestGuru.html#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1GrUKGJB-DW5XJKMQ8nwslSW_YWizgLzj%26export%3Ddownload)
